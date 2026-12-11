@@ -46,12 +46,12 @@ h3{font-size:1.25rem}
 .topbar a{color:#F0566B}
 .hero .eyebrow{color:#F0566B}
 header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;padding:.9rem 0;gap:1rem}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.55rem 0;gap:1rem}
 .logo{display:flex;align-items:center;gap:.7rem;font-weight:800;letter-spacing:.08em}
 /* Official logo: public/images/galadima-logo.png used exactly as supplied — aspect preserved, never stretched */
-.logo img{height:72px;width:auto;max-width:240px;object-fit:contain}
-footer .logo img{background:#fff;border-radius:12px;padding:8px;height:88px}
-@media(max-width:640px){.logo img{height:56px;max-width:190px}footer .logo img{height:72px}}
+.logo img{height:96px;width:auto;max-width:300px;object-fit:contain}
+footer .logo img{background:#fff;border-radius:12px;padding:8px;height:104px}
+@media(max-width:640px){.logo img{height:76px;max-width:240px}footer .logo img{height:84px}}
 .logo-full,.split img.logo-full{width:100%;max-width:440px;height:auto;object-fit:contain}
 .about-hero{text-align:center}
 .about-hero .logo-full{display:block;margin:0 auto 1.5rem}
